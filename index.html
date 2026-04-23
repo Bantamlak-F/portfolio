@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bantamlak F. — Software Developer portfolio showcasing projects, experience, and skills." />
+  <title>Bantamlak F. — Software Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======== NAVIGATION ======== -->
+  <header id="site-header">
+    <nav class="nav-container" id="main-nav">
+      <a href="#hero" class="nav-logo">BF</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ======== HERO ======== -->
+    <section id="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <!-- REPLACE: name -->
+        <h1>Bantamlak F.</h1>
+        <!-- REPLACE: role -->
+        <p class="hero-role">Software Developer</p>
+        <!-- REPLACE: tagline -->
+        <p class="hero-tagline">I build clean, reliable, and user-focused software solutions that solve real-world problems.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ABOUT ======== -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-avatar">
+            <!-- REPLACE: photo path -->
+            <div class="avatar-placeholder">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+          <div class="about-text">
+            <!-- REPLACE: bio paragraphs -->
+            <p>
+              I'm a passionate software developer with a strong foundation in building scalable web applications and solving complex technical challenges. I thrive in collaborative environments and take pride in writing clean, maintainable code.
+            </p>
+            <p>
+              With experience spanning both front-end and back-end development, I enjoy working across the full stack to deliver end-to-end solutions. I'm always eager to learn new technologies and apply best practices to every project I undertake.
+            </p>
+            <p>
+              Outside of coding, I enjoy exploring open-source projects, contributing to the developer community, and staying current with emerging trends in software engineering.
+            </p>
+            <div class="about-meta">
+              <!-- REPLACE: location, email -->
+              <span><i class="fas fa-map-marker-alt"></i> Addis Ababa, Ethiopia</span>
+              <span><i class="fas fa-envelope"></i> bantamlak@example.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== WORK EXPERIENCE ======== -->
+    <section id="experience">
+      <div class="container">
+        <h2 class="section-title">Work Experience</h2>
+        <ol class="timeline">
+
+          <!-- REPLACE: job entry 1 -->
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Senior Software Developer</h3>
+                <span class="timeline-period">Jan 2023 — Present</span>
+              </div>
+              <span class="timeline-company"><i class="fas fa-building"></i> Tech Solutions Ltd.</span>
+              <p>Led development of a microservices-based platform serving 50,000+ users. Architected RESTful APIs, mentored junior developers, and drove adoption of CI/CD pipelines that reduced deployment time by 40%.</p>
+              <ul class="timeline-tags">
+                <li>Python</li><li>Django</li><li>Docker</li><li>PostgreSQL</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- REPLACE: job entry 2 -->
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Full-Stack Developer</h3>
+                <span class="timeline-period">Jun 2021 — Dec 2022</span>
+              </div>
+              <span class="timeline-company"><i class="fas fa-building"></i> Digital Agency Co.</span>
+              <p>Built and maintained client-facing web applications using React and Node.js. Collaborated with UX designers to implement responsive interfaces and improved page load speed by 35% through performance optimizations.</p>
+              <ul class="timeline-tags">
+                <li>React</li><li>Node.js</li><li>MongoDB</li><li>AWS</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- REPLACE: job entry 3 -->
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Junior Developer</h3>
+                <span class="timeline-period">Aug 2019 — May 2021</span>
+              </div>
+              <span class="timeline-company"><i class="fas fa-building"></i> StartUp Hub</span>
+              <p>Developed features for an internal project management tool. Contributed to front-end UI components and participated in agile sprints, code reviews, and daily standups.</p>
+              <ul class="timeline-tags">
+                <li>JavaScript</li><li>Vue.js</li><li>MySQL</li>
+              </ul>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======== EDUCATION & CERTIFICATIONS ======== -->
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">Education &amp; Certifications</h2>
+        <div class="edu-grid">
+
+          <div class="edu-block">
+            <h3 class="edu-block-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+            <ul class="edu-list">
+
+              <!-- REPLACE: degree entry 1 -->
+              <li class="edu-item">
+                <div class="edu-item-header">
+                  <strong>B.Sc. in Computer Science</strong>
+                  <span class="edu-period">2015 — 2019</span>
+                </div>
+                <span class="edu-institution">Addis Ababa University</span>
+                <p class="edu-note">Graduated with honors. Thesis on distributed systems and fault tolerance.</p>
+              </li>
+
+              <!-- REPLACE: degree entry 2 (optional) -->
+              <li class="edu-item">
+                <div class="edu-item-header">
+                  <strong>High School Diploma</strong>
+                  <span class="edu-period">2011 — 2015</span>
+                </div>
+                <span class="edu-institution">Excellence Academy</span>
+              </li>
+
+            </ul>
+          </div>
+
+          <div class="edu-block">
+            <h3 class="edu-block-title"><i class="fas fa-certificate"></i> Licenses &amp; Certifications</h3>
+            <ul class="cert-list">
+
+              <!-- REPLACE: cert entry 1 -->
+              <li class="cert-item">
+                <i class="fas fa-award cert-icon"></i>
+                <div>
+                  <strong>AWS Certified Developer – Associate</strong>
+                  <span class="cert-issuer">Amazon Web Services &middot; 2023</span>
+                </div>
+              </li>
+
+              <!-- REPLACE: cert entry 2 -->
+              <li class="cert-item">
+                <i class="fas fa-award cert-icon"></i>
+                <div>
+                  <strong>Professional Scrum Master I (PSM I)</strong>
+                  <span class="cert-issuer">Scrum.org &middot; 2022</span>
+                </div>
+              </li>
+
+              <!-- REPLACE: cert entry 3 -->
+              <li class="cert-item">
+                <i class="fas fa-award cert-icon"></i>
+                <div>
+                  <strong>Google Associate Cloud Engineer</strong>
+                  <span class="cert-issuer">Google Cloud &middot; 2021</span>
+                </div>
+              </li>
+
+              <!-- REPLACE: cert entry 4 -->
+              <li class="cert-item">
+                <i class="fas fa-award cert-icon"></i>
+                <div>
+                  <strong>Meta Front-End Developer Certificate</strong>
+                  <span class="cert-issuer">Meta / Coursera &middot; 2020</span>
+                </div>
+              </li>
+
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PROJECTS ======== -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+          <!-- REPLACE: project card 1 -->
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="project-body">
+              <h3>Analytics Dashboard</h3>
+              <p>A real-time analytics platform with interactive charts, user segmentation, and exportable reports built for a SaaS product.</p>
+              <ul class="project-tags">
+                <li>React</li><li>D3.js</li><li>Node.js</li><li>PostgreSQL</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="View live demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" aria-label="View source code"><i class="fab fa-github"></i> Source</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- REPLACE: project card 2 -->
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="project-body">
+              <h3>E-Commerce Platform</h3>
+              <p>A full-featured online store with product management, cart, payment integration (Stripe), and order tracking.</p>
+              <ul class="project-tags">
+                <li>Next.js</li><li>Stripe</li><li>MongoDB</li><li>Tailwind</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="View live demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" aria-label="View source code"><i class="fab fa-github"></i> Source</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- REPLACE: project card 3 -->
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div class="project-body">
+              <h3>AI Task Manager</h3>
+              <p>A productivity app that uses NLP to parse plain-English task descriptions and auto-assigns priorities, deadlines, and categories.</p>
+              <ul class="project-tags">
+                <li>Python</li><li>FastAPI</li><li>OpenAI API</li><li>React</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="View live demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" aria-label="View source code"><i class="fab fa-github"></i> Source</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- REPLACE: project card 4 -->
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-lock"></i>
+            </div>
+            <div class="project-body">
+              <h3>Auth Microservice</h3>
+              <p>A standalone authentication service with JWT, OAuth2 (Google/GitHub), refresh token rotation, and role-based access control.</p>
+              <ul class="project-tags">
+                <li>Go</li><li>JWT</li><li>Redis</li><li>Docker</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="View live demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" aria-label="View source code"><i class="fab fa-github"></i> Source</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- REPLACE: project card 5 -->
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="project-body">
+              <h3>Mobile Expense Tracker</h3>
+              <p>A cross-platform mobile app for tracking personal expenses with category breakdowns, monthly budgets, and CSV export.</p>
+              <ul class="project-tags">
+                <li>React Native</li><li>Expo</li><li>SQLite</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="View live demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" aria-label="View source code"><i class="fab fa-github"></i> Source</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- REPLACE: project card 6 -->
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-server"></i>
+            </div>
+            <div class="project-body">
+              <h3>DevOps Pipeline Toolkit</h3>
+              <p>A collection of reusable CI/CD pipeline templates and shell scripts for automated testing, Docker builds, and Kubernetes deployments.</p>
+              <ul class="project-tags">
+                <li>Bash</li><li>GitHub Actions</li><li>Kubernetes</li><li>Helm</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="View live demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" aria-label="View source code"><i class="fab fa-github"></i> Source</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SKILLS ======== -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-categories">
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Languages</h3>
+            <div class="skills-list">
+              <!-- REPLACE: skill levels -->
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">Python</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">JavaScript</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">TypeScript</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">Go</span>
+                  <span class="skill-percent">65%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Frameworks &amp; Libraries</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">React / Next.js</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">Django / FastAPI</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">Node.js / Express</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">React Native</span>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Tools &amp; Infrastructure</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">Docker / Kubernetes</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="82"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">AWS / GCP</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">PostgreSQL / MongoDB</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-label">Git / CI/CD</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CONTACT ======== -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-sub">I'm open to new opportunities, collaborations, and conversations. Feel free to reach out!</p>
+        <div class="contact-grid">
+          <!-- REPLACE: contact details -->
+          <a href="mailto:bantamlak@example.com" class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <span>bantamlak@example.com</span>
+          </a>
+          <a href="https://linkedin.com/in/bantamlak" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i>
+            <span>linkedin.com/in/bantamlak</span>
+          </a>
+          <a href="https://github.com/bantamlak" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+            <span>github.com/bantamlak</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer>
+    <div class="container footer-inner">
+      <!-- REPLACE: name / year -->
+      <p>&copy; 2024 Bantamlak F. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="https://github.com/bantamlak" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/bantamlak" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:bantamlak@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
